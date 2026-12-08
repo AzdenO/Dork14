@@ -17,7 +17,7 @@ Logger.init(ServerBus,Resources);
 Resources.assignLogger(Logger.log);
 
 //start service manager
-ServiceManager.init(Logger.log,Resources, ServerBus)
+await ServiceManager.init(Logger.log,Resources, ServerBus)
 
 //start dork
 DiscordControl.init(Logger.log, Resources, ServiceManager, ServerBus)

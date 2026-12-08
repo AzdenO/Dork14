@@ -30,13 +30,13 @@ let ServerBus;
  * console.log calls for a more comprehensive logging infrastructure
  * @param {Object} resources Object exported by the resource manager, stored as a global in this module
  */
-function init(logger,resources,bus){
+async function init(logger,resources,bus){
     Services.Logger = logger;
     Services.Resources = resources;
     Config = Services.Resources.getServiceManagerConfig()
     ServerBus = bus;
     Services.Logger(SERVICE_NAME,"Beginning Initialisation","INFO");
-    load();
+    await load();
 }
 ////////////////////////////////////////////////////////////////////////////////////////
 /**
