@@ -434,7 +434,11 @@ async function deleteActivity(interaction, actId, caller, override=false){
         const activity = await ServiceManager.getDatabaseManager().getActivity(actId)
         if(activity){
             Log(SERVICENAME, "Deleting discord message embed...","INFO");
-            await Abstracts.Messaging.deleteMessage(activity.messageId, activity.destination)
+            try{
+                await Abstracts.Messaging.deleteMessage(activity.messageId, activity.destination)
+            }catch (e) {
+                Log(SERVICENAME, "Activity message does not exist","INFO");
+            }
             Log(SERVICENAME, "Message deleted successfully, deleting database entry...","INFO");
             if(await ServiceManager.getDatabaseManager().deleteActivity(actId)){
                 await CommandRegister.loadRemovePlayer(await ServiceManager.getDatabaseManager().getAllActivityIDs(), true)
