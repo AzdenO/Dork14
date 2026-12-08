@@ -1,0 +1,118 @@
+{
+  "DESTINY2": {
+    "name": "Destiny 2",
+    "act_types": {
+      "DUNN": {
+        "name": "Dungeon",
+        "maxNum": 3,
+        "actNames": [
+          "Sundered Doctrine",
+          "Vespers Host",
+          "Ghosts of the Deep",
+          "Warlords Ruin",
+          "Spire of the Watcher",
+          "Prophecy",
+          "Grasp of Avarice",
+          "Pit of Heresy",
+          "Equilibrium",
+          "Shattered Throne"
+        ]
+      },
+      "RAID": {
+        "name": "Raid",
+        "maxNum": 6,
+        "actNames": [
+          "Pantheon - Insurrection Prime Revolutionary",
+          "Pantheon - Morgath Surpassing",
+          "Pantheon - Calus Resplendant",
+          "Epic Desert Perpetual",
+          "Desert Perpetual",
+          "Salvations Edge",
+          "Root of Nightmares",
+          "Vow of the Disciple",
+          "Deep Stone Crypt",
+          "Garden of Salvation",
+          "Last Wish",
+          "Kings Fall",
+          "Crotas End",
+          "Vault of Glass",
+          "Random Raid"
+        ]
+      }
+    }
+  },
+  "WARFRAME": {
+    "name": "Warframe",
+    "act_types": {
+      "VDFS": {
+        "name": "Void Fissures",
+        "maxNum": 4,
+        "actNames": [
+          "Lith",
+          "Meso",
+          "Axi",
+          "Neo",
+          "requiem"
+        ]
+      },
+      "BNTS": {
+        "name": "Bounties",
+        "maxNum": 4,
+        "actNames": [
+          "Plains of Eidolon",
+          "Orb Vallis",
+          "Cambion Drift",
+          "Zariman",
+          "Entrati's Labs",
+          "Hollvania"
+        ]
+      },
+      "ENDG": {
+        "name": "Endgame and Weeklies",
+        "maxNum": 4,
+        "actNames": [
+          "Sortie",
+          "Archon Hunt",
+          "Elite Deep Archimedia",
+          "Elite Temporal Archimedia",
+          "Descendia",
+          "Steel Path Incursions",
+          "Arbitrations",
+          "The Circuit"
+        ]
+      },
+      "6MAN": {
+        "name": "Icebind",
+        "maxNum": 6,
+        "actNames": [
+          "Icebind"
+        ]
+      }
+    }
+  },
+  "DIVISION2": {
+    "name": "The Division 2",
+    "act_types": {
+
+    }
+  },
+  "HORR": {
+    "name": "Horror Games",
+    "act_types": {
+      "PHAS": {
+        "name": "Phasmophobia",
+        "maxNum": 4,
+        "actNames": [
+          "Phasmophobia"
+        ]
+      },
+      "REPO": {
+        "name": "REPO",
+        "maxNum": 4,
+        "actNames": [
+          "REPO"
+        ]
+      }
+    }
+  }
+}

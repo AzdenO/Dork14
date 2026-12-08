@@ -1,0 +1,46 @@
+{
+  "userOptionCommands": [
+    {
+      "name": "activity_ban",
+      "description": "ADMIN ONLY: Ban a member from joining activity cards for a period of 1 week",
+      "permissionLevel": "2",
+      "required": true,
+      "optionName": "member",
+      "optionDescription": "The member to ban"
+    }
+  ],
+  "gameOptionCommands": [
+    {
+      "name": "learner_event",
+      "description": "Create an activity card where learners and inexperienced players can join",
+      "permissionLevel": "4",
+      "required": true,
+      "optionName": "game",
+      "optionDescription": "The game to make the card for"
+    },
+    {
+      "name": "normal_event",
+      "description": "Create an activity where only experienced players can join",
+      "permissionLevel": "4",
+      "required": true,
+      "optionName": "game",
+      "optionDescription": "The game to make the card for"
+    },
+    {
+      "name": "card_destination",
+      "description": "ADMIN ONLY: Set the destination channel for a games cards.",
+      "permissionLevel": "1",
+      "required": true,
+      "optionName": "game",
+      "optionDescription": "The game you wish to set its card destination channel"
+    }
+  ],
+  "dynamicCommands":{
+    "remPlayer": {
+      "name": "remove_player",
+      "description": "ADMIN ONLY: Remove a player from a specific activity",
+      "optionName": "activity",
+      "optionDescription": "The ID of the activity to remove a player from"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "activity": {
+    "title": "",
+    "description": "",
+    "color": 16752384,
+    "fields": [
+      {
+        "name": "**Activity:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Time/Date:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Activity ID:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Description:**",
+        "value": "",
+        "inline": false
+      }
+    ],
+    "author": {
+      "name": "",
+      "url": "",
+      "icon_url": ""
+    }
+  }
+}

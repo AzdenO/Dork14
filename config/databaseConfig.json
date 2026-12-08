@@ -1,0 +1,21 @@
+{
+  "collections": {
+    "usermain":
+    {
+      "db": "members",
+      "collection": "main"
+    },
+    "preferences":{
+      "db": "members",
+      "collection": "preferences"
+    },
+    "events": {
+      "db": "events",
+      "collection": "raids"
+    },
+    "analytics_daily_reports": {
+      "db": "analytics",
+      "collection": "daily-reports"
+    }
+  }
+}

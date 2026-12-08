@@ -1,0 +1,77 @@
+{
+  "StringOptionCommands": [
+    {
+      "name": "generatepurge",
+      "description": "ADMIN ONLY: Generate a member purge list, analysing user messages within the provided time span",
+      "permissionLevel": "1",
+      "optionName": "time_span",
+      "optionDescription": "The span of time with which to analyse messages within",
+      "optionRequired": true,
+      "options": [
+        {
+          "name": "1 Month",
+          "value": "1"
+        },
+        {
+          "name": "2 Months",
+          "value": "2"
+        },
+        {
+          "name": "3 Months",
+          "value": "3"
+        }
+      ]
+    }
+  ],
+  "singleCommands": [
+    {
+      "name": "addanalysischannel",
+      "description": "ADMIN ONLY: Add this channel to the list of channels that go under anaylsis for inactivity purges",
+      "permissionLevel": "1"
+    },
+    {
+      "name": "viewanalysischannels",
+      "description": "ADMIN ONLY: Get the full list of channels currently in the purge analysis list",
+      "permissionLevel": "2"
+    },
+    {
+      "name": "setdestinationchannel",
+      "description": "ADMIN ONLY: Set the channel where inactivity reports and messages are sent",
+      "permissionLevel": "1"
+    },
+    {
+      "name": "viewexemptions",
+      "description": "ADMIN ONLY: View the full list of members currently exempt from purge generation",
+      "permissionLevel": "2"
+    }
+  ],
+  "userOptionCommands": [
+    {
+      "name": "addexception",
+      "description": "ADMIN ONLY: Add a server member to the list of members to be ignored when generating purges",
+      "permissionLevel": "2",
+      "required": true,
+      "optionName": "member",
+      "optionDescription": "The member to add to the exception list"
+    }
+  ],
+  "channelOptionCommands": [
+    {
+      "name": "remove_analysis_channel",
+      "description": "ADMIN ONLY: Remove a channel from the purge analysis list",
+      "permissionLevel": "1",
+      "required": true,
+      "optionName": "channel",
+      "optionDescription": "The channel to remove"
+    }
+  ],
+  "dynamicCommands": {
+    "remove_exemption": {
+      "name": "remove_exemption",
+      "permissionLevel": "1",
+      "description": "ADMIN ONLY: Remove a member from the purge exemption list",
+      "optionName": "member",
+      "optionDescription": "The member to remove from the list"
+    }
+  }
+}

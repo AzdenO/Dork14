@@ -1,0 +1,20 @@
+{
+  "name": "dork_14",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "lodash.chunk": "^4.2.0",
+    "mongodb": "^7.4.0"
+  }
+}

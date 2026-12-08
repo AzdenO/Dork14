@@ -1,0 +1,31 @@
+{
+  "flagConf": {
+    "WARN": {
+      "capture": true,
+      "emit": true,
+      "stdout": true
+    },
+    "ERROR": {
+      "capture": true,
+      "emit": true,
+      "stdout": true
+    },
+    "INFO": {
+      "capture": true,
+      "emit": false,
+      "stdout": true
+    },
+    "DEBUG": {
+      "capture": false,
+      "emit": false,
+      "stdout": false
+    }
+  },
+  "serviceConf": {
+
+  },
+  "stdout": true,
+  "emit": true,
+  "capture": false,
+  "logDir": "/home/azden/Dork14"
+}

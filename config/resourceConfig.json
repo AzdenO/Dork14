@@ -1,0 +1,17 @@
+{
+  "resourceDir": "./assets/json/",
+  "configDir": "./config/",
+  "resources": [
+    "standardInteractionReplies.json"
+  ],
+  "configs": [
+    "loggerConfig.json",
+    "databaseConfig.json",
+    "servicemanagerConfig.json",
+    "inactivityConfig.json",
+    "messagingConfig.json",
+    "newMemberConfig.json",
+    "embedConfig.json",
+    "ActivityConfig.json"
+  ]
+}

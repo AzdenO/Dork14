@@ -1,0 +1,40 @@
+{
+  "cardDestinations": {
+    "DESTINY2": {
+      "LEARN": "1466419221507604522",
+      "NORMAL": "1428139756427939946"
+    },
+    "DIVISION2": {
+      "LEARN": "",
+      "NORMAL": ""
+    },
+    "WARFRAME": {
+      "LEARN": "1579172168896614450",
+      "NORMAL": "1579172168896614450"
+    },
+    "HORR": {
+      "LEARN": "1533904532424101979",
+      "NORMAL": "1533904532424101979"
+    }
+  },
+  "controllerReplies": {
+    "destSet": "Successfully set card destination",
+    "destSetFail": "Could not set the card type destination",
+    "wrongLearnNum": "The number of learners you have exceeds or is equal to the maximum number of players allowed for your desired activity",
+    "uploadErr": "Sorry there mate, I couldn't send this to ye olde database, try again in a little while or let an admin know",
+    "descLimit": "There is a 300 character limit imposed on activity descriptions which you have exceeded",
+    "msgErr": "Sorry there mate, I couldn't send the card to the right channel. Try again in a bit, or let an admin know",
+    "delErr": "Sorry mate, I couldn't delete the activity, try again in a little while, or let an admin know",
+    "invPer": "OY! You can't do that, It isn't your activity and you are not an admin",
+    "actDel": "The activity has been deleted, a shame :(",
+    "editErr": "Sorry there pal, I couldn't send you the edit form for some reason. Try again in a little while or let an admin know",
+    "edit": "Activity has been updated. Make sure you get it filled up gamer!",
+    "joinErr": "Sorry chum, couldn't get you on the card. Try again later or let an admin know",
+    "join": "**You're on the card!**\n\nMake sure to turn up on time, and if you are on as a reserve, make sure you are around to fill a spot if needed",
+    "joinFull": "Are you blind? that list is already full.\n\n Pop yourself as an alt instead in case a spot opens up, and get yourself to Specsavers",
+    "remErr": "Could not remove player from activity",
+    "levErr": "Ahh bollox. Couldn't get you off the card there mate. Try again in a bit or let an admin know",
+    "leave": "I've taken you off of the card. Go touch some grass now, you know the rest of those on the card bloody won't",
+    "remFormErr": "Could not load the player removal form"
+  }
+}

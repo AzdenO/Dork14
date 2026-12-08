@@ -1,0 +1,58 @@
+{
+  "simpleCommands": [
+    {
+      "name": "simulate_join",
+      "description": "ADMIN ONLY: Simulate a new member joining to test welcoming features",
+      "permissionLevel": "1"
+    },
+    {
+      "name": "set_welcome_channel",
+      "description": "ADMIN ONLY: Set the channel where welcome messages are sent",
+      "permissionLevel": "1"
+    },
+    {
+      "name": "view_welcome_messages",
+      "description": "ADMIN ONLY: View all welcome messages"
+    }
+  ],
+  "dynamicCommands": {
+    "removeWelcomeMessage": {
+      "name": "remove_welcome_message",
+      "description": "ADMIN ONLY: Remove a welcome message from the list of randomly selected messages",
+      "optionName": "message",
+      "optionDescription": "Select the ID of the message you wish to remove.",
+      "required": true,
+      "permissionLevel": "1"
+    }
+  },
+  "stringInputCommands": [
+    {
+      "name": "add_welcome_message",
+      "description": "ADMIN ONLY: Add a welcome message to the list of randomly selected messages",
+      "permissionLevel": "1",
+      "optionName": "message",
+      "required": true,
+      "optionDescription": "Write a message, and make sure to include the [NAME] member name replacer"
+    }
+  ],
+  "stringOptionCommands": [
+    {
+      "name": "welcome_switch",
+      "description": "ADMIN ONLY: Turn welcoming functions on/off",
+      "required": true,
+      "permissionLevel": "0",
+      "optionName": "state",
+      "optionDescription": "Whether welcoming is on/off",
+      "options": [
+        {
+          "name": "on",
+          "value": "1"
+        },
+        {
+          "name": "off",
+          "value": "0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "welcome": {
+    "title": "Welcome to Skill Issues Inc.",
+    "description": "Congratulations! You made it to THE premier gaming community out there (At least that's my opinion on the matter)\n Before you tuck in, read everything below so you can get yourself set up.",
+    "fields": [
+      {
+        "name": "**1. Finish Onboarding:**",
+        "value": "You should be able to see your onboarding tasks at the top of the channel list. Make sure you go through all of those and read up on our community rules",
+        "inline": false
+      },
+      {
+        "name": "**2. Select your roles:**",
+        "value": "At the top of the channel list again, click on **\"channels and roles\"**. You'll see some questions to answer which will give you access to certain game channels and roles",
+        "inline": false
+      },
+      {
+        "name": "**3. Check out any upcoming events:**",
+        "value": "Other people and yourself can use our in-house bot to create activity cards for games. These are in **#event-cards** for every game category, as well as **#normal-runs** **#sherpa-runs** for the Destiny category. To create a card, see the instructions found in **#server-help**",
+        "inline": false
+      },
+      {
+        "name": "**4. Head out and explore gamer:**",
+        "value": "And that's it! You should be all setup to take part in events, converse with your fellow gamer, whatever you fancy. We have members from all around this big blue ball we share, so don't be afraid to get stuck in!",
+        "inline": false
+      }
+    ],
+    "footer": {
+      "name": "Dork-14 at Skill Issues Inc.",
+      "url": "https://discord.gg/skill-issues-inc",
+      "icon_url": ""
+    },
+    "colour":16753920
+  },
+  "viewMessages": {
+    "title": "Welcome Message Bank",
+    "colour": 16753920,
+    "description": "Read all messages currently in the message bank. Everytime a member joins, one message from the bank is selected and sent to the welcome channel",
+    "fields": [
+      {
+        "name": "**Messages:**",
+        "value": "",
+        "inline": false
+      }
+    ]
+  }
+}

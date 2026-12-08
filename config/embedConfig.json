@@ -1,0 +1,9 @@
+{
+  "brandingDirectory": "./assets/images/",
+  "logoImage": "logo_black.jpg",
+  "standardFooter": {
+    "text": "Dork-14 at Skill Issues Inc.",
+    "url": "https://discord.gg/skill-issues-inc",
+    "iconURL": ""
+  }
+}

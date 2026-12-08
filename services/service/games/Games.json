@@ -1,0 +1,61 @@
+{
+  "DESTINY2": {
+    "name": "Destiny 2",
+    "act_types": {
+      "DUNN": {
+        "name": "Dungeon",
+        "maxNum": 3,
+        "actNames": [
+          "Sundered Doctrine",
+          "Vespers Host",
+          "Ghosts of the Deep",
+          "Warlords Ruin",
+          "Spire of the Watcher",
+          "Prophecy",
+          "Grasp of Avarice",
+          "Pit of Heresy",
+          "Equilibrium",
+          "Random Dungeon"
+        ]
+      },
+      "RAID": {
+        "name": "Raid",
+        "maxNum": 6,
+        "actNames": [
+          "Pantheon - Insurrection Prime Revolutionary",
+          "Pantheon - Morgath Surpassing",
+          "Pantheon - Calus Resplendant",
+          "Epic Desert Perpetual",
+          "Desert Perpetual",
+          "Salvations Edge",
+          "Root of Nightmares",
+          "Vow of the Disciple",
+          "Deep Stone Crypt",
+          "Garden of Salvation",
+          "Last Wish",
+          "Kings Fall",
+          "Crotas End",
+          "Vault of Glass",
+          "Random Raid"
+        ]
+      },
+      "EXCI": {
+        "name": "Excision",
+        "maxNum": 12,
+        "actNames": [
+          "Narrative",
+          "Normal",
+          "Grandmaster"
+        ]
+      },
+      "12CR": {
+        "name": "Crucible 12",
+        "maxNum": 12,
+        "actNames": [
+          "Control",
+          "Iron Banner"
+        ]
+      }
+    }
+  }
+}

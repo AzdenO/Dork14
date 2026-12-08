@@ -1,0 +1,30 @@
+{
+  "welcomeChannel": "1428082110219944116",
+  "welcomes": [
+    {
+      "message": "Ay up! it's [NAME]. Welcome to the club my good sir",
+      "id": "RYBK3G"
+    },
+    {
+      "message": "Finally, [NAME] has arrived.",
+      "id": "9EN8CX"
+    },
+    {
+      "message": "Ayo it's [NAME]. Welcome to the cool kids club",
+      "id": "1Y42W8"
+    }
+  ],
+  "maximumMessageLength": 200,
+  "maxMessages": 15,
+  "welcomingOn": true,
+  "interactionReplies": {
+    "messageTooLong": "That message is too long, messages must be less than",
+    "missingReplacer": "Your message is missing the name replacer: [NAME]",
+    "messageMax": "The list of messages is at maximum, remove one before attempting to add more",
+    "messageAdded": "Your message has been added to the list of welcome messages",
+    "messageRemoved": "Message has been removed from the welcome bank",
+    "joinSimulated": "Simulated you joining the server",
+    "destinationChannelSet": "Welcome messages will now be delivered to this channel",
+    "welcomingState": "Welcoming state has been altered"
+  }
+}

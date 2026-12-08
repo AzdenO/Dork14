@@ -1,0 +1,104 @@
+{
+  "analysisList": {
+    "title": "Purge Analysis List",
+    "description": "## These are the channels marked for analysis when generating a purge",
+    "color": 16753920,
+    "fields": [
+      {
+        "name": "**Channel Name:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Collated at:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Additional Notes:**",
+        "value": "",
+        "inline": false
+      }
+    ]
+  },
+  "kickEmbed": {
+    "title": "Skill Issues Inc. Kicked for Inactivity",
+    "description": "Apologies, you have been removed from the server. Don't worry you didn't do anything wrong, we have simply removed inactive members from the server. If you would like to rejoin at any point, you are welcome to come back via the link below:\n https://discord.gg/skillissuesinc",
+    "color": 16753920,
+    "fields": []
+  },
+  "purgeEmbed": {
+    "title": "Purge Collation",
+    "description": "",
+    "color": 16753920,
+    "fields": []
+  },
+  "purgeFinal": {
+    "title": "Purge Generation Results",
+    "description": "",
+    "color": 16753920,
+    "fields": [
+      {
+        "name": "**Channels Analysed:**",
+        "value": "",
+        "inline": false
+      },
+      {
+        "name": "**Messages Analysed:**",
+        "value": "",
+        "inline": false
+      },
+      {
+        "name": "**Total Exempt Members:**",
+        "value": "",
+        "inline": false
+      },
+      {
+        "name": "**Total Eligible Found:**",
+        "value": "",
+        "inline": false
+      }
+    ],
+    "author": {
+      "name": "",
+      "url": "",
+      "icon_url": ""
+    }
+  },
+  "exceptionList": {
+    "title": "Purge Exemptions",
+    "description": "## These members are exempt from purge generation",
+    "color": 16753920,
+    "fields": [
+      {
+        "name": "**Member:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Collated at:**",
+        "value": "",
+        "inline": true
+      },
+      {
+        "name": "**Additional Notes:**",
+        "value": "",
+        "inline": false
+      }
+    ],
+    "author": {
+      "name": "",
+      "url": "",
+      "icon_url": ""
+    }
+  },
+  "purgePGCR": {
+    "title": "After Action Report",
+    "description": "A server-wide purge has just been completed",
+    "author": {
+      "name": "",
+      "url": "",
+      "icon_url": ""
+    }
+  }
+}
